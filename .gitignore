@@ -1,0 +1,25 @@
+# build artifacts
+backend/target/
+.cargo-cache/
+.tmp/
+
+# runtime state (connections, tokens, ignore rules) — see data/.gitignore
+# Wine prefix used when testing the Windows build
+.wine-test/
+
+# demo runtime leftovers
+demo/data/state-replicas.json
+
+# node modules for the e2e harness
+tools/e2e/node_modules/
+node_modules/
+
+# editor / OS noise
+.DS_Store
+*.swp
+
+
+*
+!dist/
+!dist/drop*
+!.gitignore
